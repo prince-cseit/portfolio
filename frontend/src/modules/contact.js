@@ -8,9 +8,10 @@ function count(){$('output').value=fields.message.value.length+' / 2000'}
 form.oninput=count;
 async function configure(){
   try{
-    if(location.protocol==='file:')return;
+    if(location.protocol==='file:'){send.disabled=false;return;}
     const r=await fetch('/api/contact',{signal:AbortSignal.timeout(4000)});
-    if(!r.ok || (await r.json()).privateInbox!==true)return;
+    if(!r.ok)throw Error();
+    if((await r.json()).privateInbox!==true){send.disabled=false;return;}
     $('#privateFields').hidden=false;
     $('#subject').hidden=true;
     fields.subject.disabled=true;
@@ -18,7 +19,11 @@ async function configure(){
     $('#notice').textContent='Your name, email and message will be stored in my private server inbox.';
     send.textContent='Send private message ↗';
     privateMode=true;
-  }catch{}finally{send.disabled=false}
+  }catch{
+    $('#notice').textContent='Contact service unavailable. Refresh or visit my GitHub profile.';
+    return;
+  }
+  send.disabled=false;
 }
 form.onsubmit=async e=>{
   e.preventDefault();
