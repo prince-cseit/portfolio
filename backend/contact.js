@@ -1,4 +1,4 @@
-const { inbox } = require('./config');
+const { inbox } = require('../../config/config');
 const { save } = require('./inbox');
 const limits = new Map();
 setInterval(() => limits.clear(), 600000).unref();
@@ -20,6 +20,7 @@ async function contact(req, send) {
   if (![name,email,message].every(x=>typeof x==='string' && x.trim()) ||
       name.length>80 || message.length>2000 || email.length>254 ||
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return send(400,'Check your name, email and message');
+  if ((limits.get(ip)||0)>=5) return send(429,'Please try again later');
   limits.set(ip,(limits.get(ip)||0)+1);
   await save({name,email,message});
   send(201,'Message saved. Thank you!');
