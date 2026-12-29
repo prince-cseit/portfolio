@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Portfolio studio · Prince Kumar Shah</title>
+<link rel="stylesheet" href="src/styles/styles.css"><link rel="stylesheet" href="studio.css">
+<script defer src="admin.js"></script>
+</head><body class="studio">
+<header><nav><a href="/" class="brand"><span class="logo">&lt;/&gt;</span> Prince.</a>
+<a href="/" target="_blank" rel="noopener">View site ↗</a><button id="exit" hidden>Sign out</button></nav></header>
+<main><p id="result" role="status"></p>
+<form id="login" method="post"><small>Owner access</small><h2>Portfolio <em>studio.</em></h2>
+<label>Admin key<input type="password" id="key" required autocomplete="current-password"></label>
+<button class="btn" disabled>Sign in →</button><p>Use the private ADMIN_TOKEN from your server. This tab signs out after 20 minutes of inactivity.</p></form>
+<div id="workspace" hidden>
+<div class="switches" role="group" aria-label="Dashboard views"><button data-view="editor">Content</button><button data-view="files">Photo &amp; résumé</button><button data-view="inbox">Inbox</button></div>
+<form id="editor"><small id="revision"></small><h2>Edit <em>portfolio.</em></h2>
+<div id="groups"></div><div class="publish"><button class="btn">Publish changes ↗</button></div></form>
+<div id="files" hidden><h2>Public <em>files.</em></h2><p>Publishing replaces the current file immediately. Check your résumé for private details first.</p>
+<div class="filegrid">
+<article><h3>Portrait</h3><p>Choose a PNG or JPEG. Your browser resizes it and removes location metadata.</p><input type="file" id="photo" aria-label="Portrait" accept="image/png,image/jpeg"><img id="preview" alt="Portrait preview" hidden><button class="btn" data-upload="photo">Publish portrait</button><button data-reset="photo">Restore illustration</button></article>
+<article><h3>Résumé</h3><p>PDF up to 5 MB</p><a href="/resume.pdf" download>Download current résumé ↓</a><input id="resume" type="file" aria-label="Résumé" accept="application/pdf"><button class="btn" data-upload="resume">Publish résumé</button><button data-reset="resume">Restore original PDF</button></article>
+</div></div>
+<div id="inbox" hidden><h2>Message <em>inbox.</em></h2><p id="mail"></p><div class="row"><button id="refresh" class="btn outline">Refresh</button><strong id="count"></strong></div>
+<div id="messages"></div><div class="row"><button id="prev">← Previous</button><button id="next">Next →</button></div></div>
+</div></main></body></html>
