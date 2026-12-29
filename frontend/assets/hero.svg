@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 520" class="art" role="img" aria-label="A floating stack of violet glass layers with a code symbol">
+<style>.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}</style><defs>
+<radialGradient id="halo"><stop stop-color="#7243ff" stop-opacity=".52"/><stop offset="1" stop-color="#704aff" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#eee5ff"/><stop offset=".36" stop-color="#aa8dff"/><stop offset=".76" stop-color="#693cf0"/><stop offset="1" stop-color="#9966ff"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#a282fb"/><stop offset=".1" stop-color="#5334bc"/><stop offset=".46" stop-color="#9c76ff"/><stop offset=".5" stop-color="#dfd4ff"/><stop offset=".56" stop-color="#6448db"/><stop offset=".92" stop-color="#301990"/><stop offset="1" stop-color="#9975ff"/></linearGradient>
+<linearGradient id="slate" x2="1" y2="1"><stop stop-color="#534990"/><stop offset="1" stop-color="#120e38"/></linearGradient>
+<path id="tile" d="M105 165 Q86 154 105 142L250 63 Q270 52 290 63L435 142 Q454 154 435 165L290 245 Q270 256 250 245Z"/>
+<path id="side" d="M95 154V181Q95 189 105 194L250 274Q270 285 290 274L435 194Q445 189 445 181V154L270 230Z"/>
+<g id="layer" stroke="#a196ff"><use href="#side" fill="url(#edge)"/><use href="#tile" fill="url(#slate)"/><use href="#tile" transform="translate(27 15) scale(.9)" fill="none" stroke-dasharray="5 6"/><path d="M330 239l63-35" stroke="#81ffef" stroke-linecap="round" stroke-width="5"/></g>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#aa9dfa" opacity=".46"/></pattern>
+</defs>
+<circle cx="270" cy="262" r="254" fill="url(#dots)"/><circle cx="270" cy="260" r="270" fill="url(#halo)"/>
+<g fill="none" stroke="#9585fa" opacity=".6"><ellipse cx="270" cy="260" rx="272" ry="132" transform="rotate(-32 270 260)"/><ellipse cx="270" cy="260" rx="269" ry="145" transform="rotate(32 270 260)" stroke-dasharray="4 7"/></g>
+<g class="float">
+<use href="#layer" y="172"/><use href="#layer" y="88"/>
+<use href="#side" fill="url(#edge)" stroke="#c5afff"/><use href="#tile" fill="url(#glass)" stroke="#e5dcff" stroke-width="2"/>
+<path d="M235 129L183 155L235 181M305 129L357 155L305 181M292 110L248 200" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#87ffe1"><circle cx="108" cy="381" r="7"/><circle cx="474" cy="115" r="5"/></g>
+<g stroke="#d8cfff" stroke-width="3"><path d="M105 69v30M90 84h30M446 374v36M428 392h36M46 256v16M38 264h16"/></g>
+</g></svg>
