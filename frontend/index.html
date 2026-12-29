@@ -4,56 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prince Kumar Shah · Software Developer</title>
 <meta name="description" content="Explore Prince Kumar Shah’s software projects, developer notes and toolkit.">
-<style>
-:root{color-scheme:dark;--bg:#0b0d17;--panel:#141726;--fg:#f7f7ff;--muted:#b0b5cb;--line:#2b3047;--accent:#b5a2ff;--mint:#69e9ce}
-:root.light{color-scheme:light;--bg:#f8f8ff;--panel:white;--fg:#171631;--muted:#52536b;--line:#d9daed;--accent:#6245c8;--mint:#007566}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;color:var(--fg);background:var(--bg);font:16px/1.6 system-ui,sans-serif}
-a{text-decoration:none;color:inherit}button,input,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}
-button{background:none;border:0;padding:0}a:hover,summary:hover,#links .active{color:var(--accent)}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav,main,footer{width:min(1180px,90%);margin:auto}
-nav,footer,.row,.brand,#links,.social,.badge,.btn,.switches{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-nav,footer{justify-content:space-between;padding:18px 0;font-weight:600;font-size:14px}
-.brand{gap:8px;font-size:22px;letter-spacing:-1px}.logo{font:bold 23px monospace;color:var(--accent)}
-#links{gap:clamp(14px,1.7vw,29px);color:var(--muted)}
-.btn,#menu,.switches button,#theme{padding:12px 21px;border-radius:11px;border:1px solid var(--line);font-weight:650;font-size:14px;transition:.2s}
-.btn{display:inline-flex;background:#b9a9ff;color:#18122e;border-color:transparent}.outline,#menu{color:var(--fg);background:var(--panel)}
-.btn:hover,#menu:hover,.switches button:hover,#theme:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--fg);background:var(--panel)}
-#theme{font-size:22px;line-height:1;padding:10px;width:44px}#menu{display:none}
-section{padding:85px 0;border-bottom:1px solid var(--line)}
-#home,.split{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:3%}
-#home{min-height:min(800px,calc(100svh - 82px));padding:52px 0;position:relative}
-small,.label{font:600 12px/1.6 monospace;color:var(--mint);text-transform:uppercase;letter-spacing:1.6px}
-.badge{gap:11px}.badge:before{content:'';width:8px;height:8px;background:var(--mint);box-shadow:0 0 14px var(--mint);border-radius:50%}
-h1,h2,h3{line-height:1.06;letter-spacing:-.058em;margin:20px 0}
-h1{font-size:clamp(58px,6.6vw,92px);line-height:1}em{font-style:normal;color:var(--accent)}
-h2{font-size:clamp(38px,4.5vw,62px)}h3{font-size:25px;letter-spacing:-.03em}
-p{color:var(--muted);max-width:56ch}#home p{font-size:18px;max-width:45ch;margin:15px 0 30px}
-.role{font-size:clamp(20px,2vw,28px);letter-spacing:-.035em;font-weight:550}
-.social{margin-top:30px;gap:10px;color:var(--muted);font-size:14px;width:fit-content}
-.art{width:100%;overflow:visible}.float{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:32px 0}
-article,details,form,.study{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
-article{display:flex;flex-direction:column}article a{margin-top:auto}article p{margin:0 0 24px}
-article a,.under{color:var(--accent);font-weight:600}
-.cover{height:152px;border-radius:12px;margin-bottom:24px;display:grid;place-items:center;background:linear-gradient(135deg,#183f42,#0c242c);color:#67efd4}
-article:nth-child(2) .cover{background:linear-gradient(135deg,#403166,#21183f);color:#cbb3ff}
-article:nth-child(3) .cover{background:linear-gradient(135deg,#4e323a,#281923);color:#ffb590}
-.cover svg{height:110px;width:100%}
-.tags article{display:block}.tags span{display:inline-block;border:1px solid var(--line);border-radius:40px;padding:6px 13px;margin:4px 0}
-details{margin:14px 0}summary{font-size:19px;font-weight:600}.switches{gap:8px}.switches button{padding:8px 14px}.switches [aria-pressed=true]{background:var(--accent);color:var(--bg)}
-[hidden]{display:none!important}
-input,textarea{display:block;width:100%;border:1px solid var(--line);background:var(--bg);padding:12px;border-radius:10px;margin:5px 0 15px}
-textarea{resize:vertical}output,form p{font-size:14px;color:var(--muted)}form button:disabled{opacity:.6}
-#contact{background:radial-gradient(ellipse at 22% 50%,#8062ff18,transparent 55%)}
-footer{padding:35px 0}.study{border-left:3px solid var(--accent)}.study h3{margin:8px 0}
-@media(max-width:1040px){#menu{display:block}.brand{margin-right:auto}#links{display:none;order:6;width:100%;padding:14px 0}#links.open{display:flex}.grid{grid-template-columns:1fr 1fr}}
-@media(max-width:780px){section{padding:52px 0}#home,.split,.grid{grid-template-columns:1fr;gap:22px}#home{padding:44px 0 12px}h1{font-size:clamp(48px,12.5vw,82px)}#home p{font-size:16px}.art{max-width:450px;margin:auto}nav,.row{gap:8px}nav{padding:12px 0}.brand{font-size:18px}.logo{font-size:17px}.btn,#menu{padding:11px 13px}form,details,article{padding:20px}.switches{gap:6px}.switches button{padding:7px 10px}}
-@media(max-width:390px){nav .btn{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{animation:none}}
-</style>
+<link rel="stylesheet" href="src/styles/styles.css">
 <body>
 <header><nav>
 <a href="#home" class="brand"><span class="logo">&lt;/&gt;</span>Prince.</a>
@@ -68,28 +19,9 @@ footer{padding:35px 0}.study{border-left:3px solid var(--accent)}.study h3{margi
 <h1>Prince<br><em>Kumar Shah.</em></h1>
 <strong class="role">Software Developer · Web &amp; Mobile</strong>
 <p>I build web and mobile apps that make everyday work easier, from managing deliveries to following up with customers.</p>
-<div class="row"><a class="btn" href="#work">View my work ↓</a><a class="btn outline" download="Prince-Kumar-Shah.pdf" href="data:application/pdf;base64,JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoYW5vbnltb3VzKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjI5MTEyMDMwKzAwJzAwJykgL0NyZWF0b3IgKGFub255bW91cykgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjI5MTEyMDMwKzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKHVuc3BlY2lmaWVkKSAvVGl0bGUgKFByaW5jZSBLdW1hciBTaGFoIHwgRGV2ZWxvcGVyIHByb2ZpbGUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAovQ291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDYxMgo+PgpzdHJlYW0KR2F0VTBiRUM9LiZBN0k1b1BuPCEnMGlmYEppRVJLS3M1T3Q9JzpxTmc2L1FcOTdjVSouIT5zLS8wJVZBXFlgVyxtY2lzUjghcGs4KVcmKzE1I2RwKTdZa01RPj08MW1VKzNGSDAjRD1fMFNwQ10pMEJwU1VyPm0lVm1JXjYtYjZHLikpJlxDL0MuLyNcNk5hcUVQZG9WUkRzUW5HJkwzalRSLUpSWENHJDFwKzFScDMxXllyQ1VIJVdSM3BfOUpZXyJgInUoJXAmUz5cQU9LM1ExKzM8QDBTcVFYcWMwKjMqcEUndDpJaiksTj1TZWFzJ1wyMUlYNjVQKS9tPFZSKC5TSnJPcjo8Z1BmR2teMlNQajtwI3Q8aUVOPEBpKWAxYDxkUlMrRU0/QFFZST1SYkRpM2tTRSdnSil1V1dWUUZkKW05RD9GJF9UKElSWGhkYUBaX0JRZixRTj9pR1xCUTNSSyhlVCJZajJScSdTYCIsaT5jWVRaNW1eOWU+M15JY1MydFc7N1AsOyU+PmRNT1NiR0xecDU4N2IpX2A6RmkwLi9RJ1ZYY1xWO0NpM2VWblFcNCtpaUFYSihxYlw1YUhUNGQkakJIQlFecXJsVisrbiJNKidrXWFFX21bIkkncVwmNG1MVS1SL1A5XyNPMEFSJT5mN2tAMElnMWMxYFJSdD03czg4QDxfJ0pwU00rMjArImRJWXAhRFZ0ZU8lXSZiJC9TPitXWHJeNT46azNHJW1wNmo4czhWSSU1al4uSlpLbVNNOWZIJWUsYEZRMm1RLy1zWjZYKEc6LjswXWReTH4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNTkyIDAwMDAwIG4gCjAwMDAwMDA4ODIgMDAwMDAgbiAKMDAwMDAwMDk0MSAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw3NGM5NGE4ODE2NTMzN2FkNmM5MWI1OTZmYzYwYzY5ND48NzRjOTRhODgxNjUzMzdhZDZjOTFiNTk2ZmM2MGM2OTQ+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjE2NDMKJSVFT0YK">Résumé <span>⤓</span></a></div>
+<div class="row"><a class="btn" href="#work">View my work ↓</a><a class="btn outline" download="Prince-Kumar-Shah.pdf" href="resume.pdf">Résumé <span>⤓</span></a></div>
 <a class="social" href="https://github.com/prince-cseit"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 0 0-4 23.3c.6.1.8-.3.8-.6v-2.2c-3.4.7-4-1.5-4-1.5-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6a4.7 4.7 0 0 1 1.3-3.3c-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.4 1.3a12 12 0 0 1 6.2 0c2.4-1.6 3.4-1.3 3.4-1.3.7 1.7.2 3 .1 3.3a4.7 4.7 0 0 1 1.3 3.3c0 4.6-2.8 5.7-5.5 6 .5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 0"/></svg> GitHub · @prince-cseit ↗</a></div>
-<svg viewBox="0 0 540 520" class="art" role="img" aria-label="A floating stack of violet glass layers with a code symbol">
-<defs>
-<radialGradient id="halo"><stop stop-color="#7243ff" stop-opacity=".52"/><stop offset="1" stop-color="#704aff" stop-opacity="0"/></radialGradient>
-<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#eee5ff"/><stop offset=".36" stop-color="#aa8dff"/><stop offset=".76" stop-color="#693cf0"/><stop offset="1" stop-color="#9966ff"/></linearGradient>
-<linearGradient id="edge"><stop stop-color="#a282fb"/><stop offset=".1" stop-color="#5334bc"/><stop offset=".46" stop-color="#9c76ff"/><stop offset=".5" stop-color="#dfd4ff"/><stop offset=".56" stop-color="#6448db"/><stop offset=".92" stop-color="#301990"/><stop offset="1" stop-color="#9975ff"/></linearGradient>
-<linearGradient id="slate" x2="1" y2="1"><stop stop-color="#534990"/><stop offset="1" stop-color="#120e38"/></linearGradient>
-<path id="tile" d="M105 165 Q86 154 105 142L250 63 Q270 52 290 63L435 142 Q454 154 435 165L290 245 Q270 256 250 245Z"/>
-<path id="side" d="M95 154V181Q95 189 105 194L250 274Q270 285 290 274L435 194Q445 189 445 181V154L270 230Z"/>
-<g id="layer" stroke="#a196ff"><use href="#side" fill="url(#edge)"/><use href="#tile" fill="url(#slate)"/><use href="#tile" transform="translate(27 15) scale(.9)" fill="none" stroke-dasharray="5 6"/><path d="M330 239l63-35" stroke="#81ffef" stroke-linecap="round" stroke-width="5"/></g>
-<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#aa9dfa" opacity=".46"/></pattern>
-</defs>
-<circle cx="270" cy="262" r="254" fill="url(#dots)"/><circle cx="270" cy="260" r="270" fill="url(#halo)"/>
-<g fill="none" stroke="#9585fa" opacity=".6"><ellipse cx="270" cy="260" rx="272" ry="132" transform="rotate(-32 270 260)"/><ellipse cx="270" cy="260" rx="269" ry="145" transform="rotate(32 270 260)" stroke-dasharray="4 7"/></g>
-<g class="float">
-<use href="#layer" y="172"/><use href="#layer" y="88"/>
-<use href="#side" fill="url(#edge)" stroke="#c5afff"/><use href="#tile" fill="url(#glass)" stroke="#e5dcff" stroke-width="2"/>
-<path d="M235 129L183 155L235 181M305 129L357 155L305 181M292 110L248 200" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#87ffe1"><circle cx="108" cy="381" r="7"/><circle cx="474" cy="115" r="5"/></g>
-<g stroke="#d8cfff" stroke-width="3"><path d="M105 69v30M90 84h30M446 374v36M428 392h36M46 256v16M38 264h16"/></g>
-</g></svg>
+<img class="art" src="assets/hero.svg" alt="Floating code symbol on violet glass layers" width="540" height="520">
 </section>
 <section id="about" class="split"><div><small>01 / About</small><h2>Hi, I’m <em>Prince.</em></h2></div><div><p>I like starting with the people who use a product. What does a driver need before leaving for a delivery? What happens when a customer changes an order?</p><p>Those questions guide my work on mobile interfaces, backend logic and admin tools. I’m especially interested in subscription services and customer management.</p><a class="under" href="#contact">Get in touch ↗</a></div></section>
 <section id="work"><small>02 / Work</small><h2>Selected <em>projects.</em></h2>
@@ -128,83 +60,7 @@ footer{padding:35px 0}.study{border-left:3px solid var(--accent)}.study h3{margi
 </form></section>
 </main>
 <footer>© 2026 Prince Kumar Shah <a href="#home">Back to top ↑</a></footer>
-<script>
-const $=selector=>document.querySelector(selector);
-const links=$('#links'),menu=$('#menu'),theme=$('#theme');
-const sections=[...document.querySelectorAll('section')].slice(0,-1);
-for(const s of sections){
-  const a=document.createElement('a');
-  a.href='#'+s.id;
-  a.textContent=s.id[0].toUpperCase()+s.id.slice(1);
-  links.append(a);
-}
-function toggle(open){
-  links.classList.toggle('open',open);
-  menu.setAttribute('aria-expanded',open);
-}
-menu.onclick=()=>toggle(!links.classList.contains('open'));
-document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
-document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
-function active(){
-  const current=sections.filter(s=>s.getBoundingClientRect().top<170).pop();
-  for(const a of links.children)a.classList.toggle('active',a.hash==='#'+current?.id);
-}
-addEventListener('scroll',active);
-active();
-function setLight(on){
-  document.documentElement.classList.toggle('light',on);
-  theme.textContent=on?'☾':'☀';
-  theme.setAttribute('aria-label',on?'Use dark theme':'Use light theme');
-}
-try{setLight(localStorage.getItem('light')==='true')}catch{setLight(false)}
-theme.onclick=()=>{
-  const on=!document.documentElement.classList.contains('light');
-  setLight(on);
-  try{localStorage.setItem('light',String(on))}catch{}
-};
-const filters=document.querySelectorAll('.switches button');
-filters.forEach((button,index)=>button.onclick=()=>{
-  filters.forEach(b=>b.setAttribute('aria-pressed',b===button));
-  document.querySelectorAll('#work article').forEach((card,i)=>card.hidden=index!==0&&index!==i+1);
-});
-const form=$('#message'),send=form.querySelector('button'),statusLine=form.querySelector('[role=status]');
-const fields=form.elements;
-let privateMode=false;
-function count(){$('output').value=fields.message.value.length+' / 2000'}
-form.oninput=count;
-async function configure(){
-  try{
-    if(location.protocol==='file:')return;
-    const r=await fetch('/api/contact',{signal:AbortSignal.timeout(4000)});
-    if(!r.ok || (await r.json()).privateInbox!==true)return;
-    $('#privateFields').hidden=false;
-    $('#subject').hidden=true;
-    fields.subject.disabled=true;
-    fields.email.disabled=fields.name.disabled=false;
-    $('#notice').textContent='Your name, email and message will be stored in my private server inbox.';
-    send.textContent='Send private message ↗';
-    privateMode=true;
-  }catch{}finally{send.disabled=false}
-}
-form.onsubmit=async e=>{
-  e.preventDefault();
-  const data=Object.fromEntries(new FormData(form));
-  if(Object.values(data).some(x=>!x.trim())){
-    statusLine.textContent='Please complete each field.';return;
-  }
-  if(!privateMode){
-    location.href='https://github.com/prince-cseit/portfolio/issues/new?'+new URLSearchParams({title:data.subject,body:data.message});
-    return;
-  }
-  send.disabled=true;
-  statusLine.textContent='Sending…';
-  try{
-    const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(15000)});
-    const result=await response.json();
-    if(response.status===201){form.reset();count()}
-    statusLine.textContent=result.message||'Could not confirm delivery.';
-  }catch{statusLine.textContent='Could not confirm delivery. Your draft is still here.'}
-  finally{send.disabled=false}
-};
-configure();
-</script></body></html>
+<script defer src="src/modules/navigation.js"></script>
+<script defer src="src/modules/projects.js"></script>
+<script defer src="src/modules/contact.js"></script>
+</body></html>
