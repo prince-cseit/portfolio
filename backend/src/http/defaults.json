@@ -1,0 +1,63 @@
+{
+  "status": "Open to collaboration",
+  "role": "Software Developer · Web & Mobile",
+  "intro": "I build web and mobile apps that make everyday work easier, from managing deliveries to following up with customers.",
+  "about": "I like starting with the people who use a product. What does a driver need before leaving for a delivery? What happens when a customer changes an order?\n\nThose questions guide my work on mobile interfaces, backend logic and admin tools. I’m especially interested in subscription services and customer management.",
+  "projects": [
+    {
+      "category": "Commerce",
+      "title": "NaturallyGood",
+      "description": "A grocery subscription service where customers can customize recurring deliveries and teams can plan routes by zone.",
+      "url": "https://naturallygood.in/"
+    },
+    {
+      "category": "CRM",
+      "title": "Nightangle",
+      "description": "A workspace for customer conversations across voice, WhatsApp, SMS and email, with team roles and license controls.",
+      "url": "https://nightangle.vercel.app/"
+    },
+    {
+      "category": "Marketplace",
+      "title": "Procurify",
+      "description": "A procurement marketplace that connects buyers requesting quotations with sellers and account managers.",
+      "url": "https://procurify-frontend-new.vercel.app/"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Languages",
+      "items": "Java, Python, C, C++"
+    },
+    {
+      "title": "Web & mobile",
+      "items": "Flutter, Next.js, Node.js"
+    },
+    {
+      "title": "Tools",
+      "items": "GitHub, Xcode, VS Code"
+    }
+  ],
+  "education": [
+    {
+      "title": "Backend development",
+      "description": "Designing APIs, checking permissions and separating a subscription plan from each delivery.",
+      "institution": "Independent study"
+    },
+    {
+      "title": "Mobile engineering",
+      "description": "Testing Flutter apps in the iPhone simulator and resolving dependencies between Flutter, CocoaPods and Xcode.",
+      "institution": "Independent study"
+    }
+  ],
+  "certificates": [],
+  "blog": [
+    {
+      "title": "Why a subscription needs a separate record for each delivery",
+      "body": "Imagine a weekly vegetable bag with four deliveries. A customer swaps tomatoes for carrots in week two. If the app changes the subscription itself, the swap can accidentally carry over to weeks three and four.\n\nKeep the plan as a template. Give each scheduled delivery its own date, contents and editing deadline. Then test that a change to week two leaves every other bag untouched."
+    },
+    {
+      "title": "Testing the last administrator rule",
+      "body": "Start with two administrators. Removing either one leaves someone who can manage the workspace. Selecting both in a bulk action changes the outcome.\n\nCheck the final membership after applying the whole proposed change. Run the same test for role edits, deactivation and removal. Each path should preserve an active administrator."
+    }
+  ]
+}

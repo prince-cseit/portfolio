@@ -1,9 +1,8 @@
-const { inbox } = require('../../config/config');
-const { save } = require('./inbox');
+const { save, enabled } = require('./inbox');
 const limits = new Map();
 setInterval(() => limits.clear(), 600000).unref();
 async function contact(req, send) {
-  if (!inbox) return send(503,'Inbox disabled');
+  if (!enabled) return send(503,'Inbox disabled');
   if (req.headers['content-type']?.split(';')[0] !== 'application/json') return send(415,'JSON required');
   if (req.headers['sec-fetch-site'] === 'cross-site') return send(403,'Cross-site request');
   const ip = req.socket.remoteAddress;
